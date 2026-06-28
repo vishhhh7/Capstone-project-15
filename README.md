@@ -25,7 +25,7 @@ This project demonstrates how to automate AWS CodePipeline execution using AWS L
 - Boto3
 - AWS Lambda
 - AWS CodePipeline
-- IAM
+- IAM 
 
 ## Deployment Steps
 
